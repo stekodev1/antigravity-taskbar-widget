@@ -1,0 +1,18 @@
+{
+  "active_group": "gemini",
+  "poll_interval_seconds": 60,
+  "query_timeout_seconds": 30,
+  "always_poll": false,
+  "hide_in_fullscreen": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "label_5h": "5h",
+  "label_weekly": "SEM",
+  "background_color": "auto",
+  "antigravity_process_names": [
+    "antigravity.exe",
+    "language_server.exe",
+    "agy.exe"
+  ],
+  "debug_logging": true
+}

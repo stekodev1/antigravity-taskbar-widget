@@ -1,0 +1,5 @@
+/target
+/installer/target
+/dist
+/config.json
+/antigravity-taskbar-debug.log
